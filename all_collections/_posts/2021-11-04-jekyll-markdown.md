@@ -27,7 +27,7 @@ The app is built using a modern and robust architecture called MVVM (Model-View-
 
 - RxJava: A reactive programming library for the JVM. RxJava helps handle asynchronous operations and event-based programs more easily. In GiPHERTO, this could be used for managing background tasks like network calls, database operations, or handling user interactions in a more responsive way.
 
-- Glide: A fast and efficient open-source media management and image loading framework for Android. GiPHERTO probably uses Glide to display images of gifts smoothly and efficiently, minimizing memory usage and improving the user experience.
+- Glide: A fast and efficient open-source media management and image loading framework for Android. GiPHERTO uses Glide to display images of gifts smoothly and efficiently, minimizing memory usage and improving the user experience.
 
 <!-- ```
 This app is designed to help you discover and explore the perfect gifts for everyone on your list.
