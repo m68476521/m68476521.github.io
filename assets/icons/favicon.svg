@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .bg { fill: #151618; }
+    .fg { fill: #eeeeee; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #eeeeee; }
+      .fg { fill: #151618; }
+    }
+  </style>
+  <circle class="bg" cx="16" cy="16" r="16" />
+  <text class="fg" x="16" y="21" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700">MO</text>
+</svg>

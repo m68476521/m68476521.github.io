@@ -1,10 +1,20 @@
 title: Miguel Orozco
 markdown: kramdown
+description: >-
+  Senior Android Engineer writing about Kotlin, Jetpack Compose, and Kotlin
+  Multiplatform (KMP) projects spanning Android, iOS, and desktop.
+url: "https://www.m68476521.com"
+logo: https://avatars.githubusercontent.com/u/966778?v=4
 
 # for atom feed
 author:
   name: Miguel Orozco
   email: m68476521.1@gmail.com
+  twitter: m68476521
+
+twitter:
+  username: m68476521
+  card: summary
 
 plugins:
   - jemoji
@@ -18,6 +28,10 @@ collections:
     output: true
 
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: https://avatars.githubusercontent.com/u/966778?v=4
   - scope:
       path: "_posts"
     values:
